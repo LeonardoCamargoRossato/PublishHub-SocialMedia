@@ -1,0 +1,43 @@
+{
+  "asset_id": "app-icon",
+  "app": "Publish Hub",
+  "purpose": "Browser favicon and mobile home-screen shortcut",
+  "source": "public/publishhub-logo.svg",
+  "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+  "approval": "Implementation and publication requested by owner; visual acceptance pending",
+  "access": "public",
+  "consumers": [
+    "index.html",
+    "public/App.webmanifest"
+  ],
+  "derivatives": [
+    {
+      "path": "public/assets/branding/app-icon/Icon32V1.png",
+      "sha256": "ab565772f4e1b0976248b381edeb09a96cb7c1900148e1e195558b86f3b066ff"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon48V1.png",
+      "sha256": "727950da9235cf895a774e655816682baa543b4b02d698d9afb6530f55b9bfba"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon180V1.png",
+      "sha256": "8e99de54dcdff832e9d98c3e590ccc9f3918a9198cfa51d6d472e63740312409"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon192V1.png",
+      "sha256": "a5e74a456ba461ff6ca59ec57a9cf32e5a8b3b2ee06210fbed61d5705979c7f2"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon512V1.png",
+      "sha256": "62aa631edb4570adf1825d943e47e8b287a2b09bbbcb567e9ed2962da208ec9d"
+    },
+    {
+      "path": "public/assets/branding/app-icon/IconMaskable512V1.png",
+      "sha256": "38e6debba6e9935e3f2b173bddfd68fef3479daf711602b33d4ef15ff11b5929"
+    },
+    {
+      "path": "public/assets/branding/app-icon/FaviconV1.ico",
+      "sha256": "65803fa7bcd20b87403834e4ae97c39c532cf18d081139c6a325fafb25c848ae"
+    }
+  ]
+}
